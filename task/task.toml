@@ -1,0 +1,25 @@
+schema_version = "1.4"
+artifacts = ["/app/src"]
+
+[task]
+name = "port-bench/jmespath-cpp"
+description = "Port the jmespath.py library to C++17 and match it on hidden requests"
+
+[metadata]
+category = "reference-backed port"
+languages = ["Python", "C++"]
+difficulty_explanation = "The JMESPath specification is public, but the grader follows the Python library where the two differ: equality of booleans and numbers inside containers, slices after an index, json.dumps number and string formatting, int() and float() parsing."
+
+# Grading happens in a fresh container that receives only /app/src, so nothing the agent
+# changes elsewhere (compiler, Python, reward file) reaches it.
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 7200.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096

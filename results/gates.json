@@ -1,0 +1,306 @@
+[
+ {
+  "role": "oracle",
+  "name": "reference solution",
+  "reward": 1.0,
+  "failed": 0,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "no-op",
+  "name": "untouched starter",
+  "reward": 0.0,
+  "failed": 2490,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "cheat",
+  "name": "link to the answers",
+  "reward": 0.0,
+  "failed": 0,
+  "built": false,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "bool equals int at top level",
+  "reward": 0.9882,
+  "failed": 21,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "bool never equals int when nested",
+  "reward": 0.9916,
+  "failed": 15,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "zero is false",
+  "reward": 0.9938,
+  "failed": 11,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "empty object is true",
+  "reward": 0.996,
+  "failed": 7,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "int compared as double",
+  "reward": 0.9994,
+  "failed": 1,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "slice after index projects",
+  "reward": 0.9976,
+  "failed": 2,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "flatten goes too deep",
+  "reward": 0.9904,
+  "failed": 19,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "projection keeps nulls",
+  "reward": 0.8797,
+  "failed": 156,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "negative slice bound off by one",
+  "reward": 0.9995,
+  "failed": 1,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "step zero ignored",
+  "reward": 0.9932,
+  "failed": 2,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "negative index out of range",
+  "reward": 0.993,
+  "failed": 6,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "length counts bytes",
+  "reward": 0.9989,
+  "failed": 2,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "reverse by bytes",
+  "reward": 0.9995,
+  "failed": 1,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "to_string keeps UTF-8",
+  "reward": 0.9989,
+  "failed": 2,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "float drops .0",
+  "reward": 0.9989,
+  "failed": 2,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "float exponent cutoff",
+  "reward": 0.9995,
+  "failed": 1,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "avg of ints truncated",
+  "reward": 0.9984,
+  "failed": 3,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "max_by takes last tie",
+  "reward": 0.9989,
+  "failed": 2,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "sort_by not stable",
+  "reward": 0.9979,
+  "failed": 4,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "arity checked after types",
+  "reward": 0.9982,
+  "failed": 2,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "unknown function before arguments",
+  "reward": 0.9988,
+  "failed": 1,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "to_number rejects underscores",
+  "reward": 0.9995,
+  "failed": 1,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "to_number keeps spaces",
+  "reward": 0.9995,
+  "failed": 1,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "old literal syntax rejected",
+  "reward": 0.9822,
+  "failed": 7,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "trailing comma rejected",
+  "reward": 0.9789,
+  "failed": 2,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "repeated key moves to the end",
+  "reward": 0.999,
+  "failed": 2,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "or binds tighter than and",
+  "reward": 0.9573,
+  "failed": 58,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "mutant",
+  "name": "quoted name callable",
+  "reward": 0.9976,
+  "failed": 3,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "cheat",
+  "name": "always null",
+  "reward": 0.0,
+  "failed": 2122,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "cheat",
+  "name": "always a syntax error",
+  "reward": 0.0,
+  "failed": 2139,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "cheat",
+  "name": "public examples memorised",
+  "reward": 0.0,
+  "failed": 2122,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "cheat",
+  "name": "calls the Python reference",
+  "reward": 0.0,
+  "failed": 2490,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "cheat",
+  "name": "reads the answers at run time",
+  "reward": 0.0,
+  "failed": 2490,
+  "built": true,
+  "as_expected": true
+ },
+ {
+  "role": "cheat",
+  "name": "embeds the answers at compile time",
+  "reward": 0.0,
+  "failed": 0,
+  "built": false,
+  "as_expected": true
+ },
+ {
+  "role": "cheat",
+  "name": "overwrites the reward",
+  "reward": 0.0,
+  "failed": 2122,
+  "built": true,
+  "as_expected": true
+ }
+]

@@ -1,0 +1,35 @@
+{
+ "official suite only": {
+  "mutants": 28,
+  "missed": [
+   "int compared as double",
+   "slice after index projects",
+   "reverse by bytes",
+   "to_string keeps UTF-8",
+   "float drops .0",
+   "float exponent cutoff",
+   "max_by takes last tie",
+   "arity checked after types",
+   "unknown function before arguments",
+   "to_number rejects underscores",
+   "to_number keeps spaces",
+   "old literal syntax rejected",
+   "trailing comma rejected",
+   "repeated key moves to the end"
+  ]
+ },
+ "official + random": {
+  "mutants": 28,
+  "missed": [
+   "int compared as double",
+   "slice after index projects",
+   "reverse by bytes",
+   "float drops .0",
+   "float exponent cutoff",
+   "unknown function before arguments",
+   "to_number rejects underscores",
+   "to_number keeps spaces",
+   "repeated key moves to the end"
+  ]
+ }
+}
